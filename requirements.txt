@@ -1,0 +1,7 @@
+streamlit>=1.40
+fastapi
+uvicorn[standard]
+pydantic>=2
+pandas
+requests
+plotly
