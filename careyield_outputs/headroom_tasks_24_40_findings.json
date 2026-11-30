@@ -1,0 +1,140 @@
+{
+    "workforce": {
+        "burnout": {
+            "analysis": "Annual staff burnout",
+            "peak_year": 2022,
+            "peak_value": 72.26,
+            "baseline_year": 2018,
+            "baseline_value": 58.06,
+            "change_from_baseline": 14.2,
+            "finding": "Staff burnout peaked in 2022 at 72.26, compared with 58.06 in the baseline year."
+        },
+        "vacancy_burnout": {
+            "analysis": "Vacancy and burnout association",
+            "pooled_correlation": 0.58,
+            "within_system_correlation": 0.759,
+            "observations": 1484,
+            "finding": "Across 1484 region-year observations, vacancy rate and burnout showed a pooled correlation of 0.580. The within-system correlation was 0.759.",
+            "caveat": "Correlation does not establish causation. The analysis does not establish whether vacancies cause burnout, burnout contributes to vacancies, or both reflect other underlying pressures."
+        },
+        "uk_eu_vacancy": {
+            "analysis": "UK vs EU vacancy",
+            "uk_mean_vacancy_pct": 12.95,
+            "eu_mean_vacancy_pct": 7.82,
+            "difference_percentage_points": 5.13,
+            "finding": "UK vacancy averaged 12.95% compared with 7.82% across EU member countries, a difference of +5.13 percentage points."
+        },
+        "burnout_comparison": {
+            "analysis": "Burnout change: UK vs other high-income countries",
+            "comparison_periods": {
+                "pre_period": "2018–2021",
+                "post_period": "2022–2024"
+            },
+            "uk_change_points": 7.14,
+            "other_high_income_change_points": 4.45,
+            "finding": "Between 2018–2021 and 2022–2024, UK burnout increased by 7.14 points. The equal-country average change across other high-income countries was +4.45 points."
+        }
+    },
+    "health_spending": {
+        "analysis": "UK vs EU health spending",
+        "currency": "USD per capita",
+        "common_years": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024
+        ],
+        "uk_mean_spending": 4781.2,
+        "eu_mean_spending": 5537.09,
+        "difference_usd": -755.9,
+        "finding": "Across common years, UK health spending averaged $4,781 per capita compared with $5,537 across EU member countries, a difference of $-756."
+    },
+    "disease": {
+        "cardiovascular": {
+            "analysis": "Cardiovascular disease trend",
+            "first_year": 2018,
+            "last_year": 2024,
+            "first_year_mean_pct": 7.63,
+            "last_year_mean_pct": 8.51,
+            "change_percentage_points": 0.88,
+            "highest_average_region": "European Region",
+            "finding": "Recorded cardiovascular prevalence changed from 7.63% in 2018 to 8.51% in 2024. The highest average regional level was in European Region.",
+            "caveat": "This is an equal-country descriptive comparison, not a population-weighted estimate. The measure is crude all-age prevalence."
+        },
+        "diabetes": {
+            "analysis": "Diabetes trend",
+            "first_year": 2018,
+            "last_year": 2024,
+            "first_year_mean_pct": 7.28,
+            "last_year_mean_pct": 8.0,
+            "change_percentage_points": 0.72,
+            "highest_average_region": "Eastern Mediterranean Region",
+            "finding": "Age-adjusted diabetes prevalence changed from 7.28% in 2018 to 8.00% in 2024. The highest average regional level was in Eastern Mediterranean Region.",
+            "caveat": "Regional averages give equal weight to countries. The diabetes measure is age-adjusted adult prevalence for ages 20–79."
+        },
+        "cancer": {
+            "analysis": "Cancer incidence by income group",
+            "high_income_mean_per_100k": 676.06,
+            "low_income_mean_per_100k": 72.43,
+            "high_to_low_income_ratio": 9.33,
+            "finding": "Recorded cancer incidence averaged 676.1 per 100,000 in high-income countries compared with 72.4 in low-income countries. The ratio was 9.33.",
+            "interpretation": "Recorded cancer incidence reflects both underlying disease occurrence and the capacity to detect, diagnose and report cancer. These figures should not be interpreted as direct evidence that the underlying disease burden is higher by the same ratio.",
+            "caveat": "Cancer incidence is crude all-age recorded incidence, not an age-standardised comparison."
+        }
+    },
+    "environmental_data": {
+        "analysis": "LOS benchmark gap and environmental data availability",
+        "systems_analysed": 212,
+        "mean_positive_los_gap_days": 0.508,
+        "mean_bed_days_per_100_admissions_per_system": 50.8,
+        "electricity_savings_kwh": null,
+        "waste_reduction_kg": null,
+        "finding": "The average positive LOS benchmark gap was 0.51 days per admission. If an average system handled 100 admissions and closed its entire positive benchmark gap, the theoretical difference would be approximately 50.8 bed-days.",
+        "disclaimer": "This is a standardised benchmark-gap illustration, not a measured or guaranteed capacity release. It assumes 100 admissions in one average system and full closure of the positive LOS benchmark gap. Actual admissions volumes are unavailable. The dataset contains no measured energy, waste, emissions, procurement or inventory records. Electricity savings and waste reductions therefore cannot be calculated from the supplied data."
+    },
+    "predictive_intelligence": {
+        "model": "GradientBoostingRegressor",
+        "forecast_target": "Next-quarter strain index",
+        "forecast_status": "Outperforms naive baseline on chronological holdout",
+        "features": [
+            "strain_lag1",
+            "strain_lag2",
+            "strain_lag3",
+            "strain_lag4",
+            "icu_lag1",
+            "ed_lag1",
+            "wait_lag1",
+            "beds_per_1000",
+            "health_spend_per_capita_usd"
+        ],
+        "training_rows": 2120,
+        "testing_rows": 848,
+        "test_target_periods": [
+            25,
+            26,
+            27,
+            28
+        ],
+        "naive_baseline_mae": 0.919,
+        "model_mae": 0.8976,
+        "naive_baseline_r2": 0.3695,
+        "model_r2": 0.4191,
+        "mae_improvement_pct": 2.33,
+        "forecast_threshold": 4.3462,
+        "systems_forecast": 212,
+        "systems_crossing_into_high_strain": 7,
+        "systems_predicted_to_recover": 14,
+        "finding": "The Gradient Boosting model achieved a test MAE of 0.898 strain-index units compared with 0.919 for the last-value baseline. It outperformed the baseline by 2.33% in MAE. 7 systems are predicted to cross into high strain and 14 are predicted to move below the forecast threshold.",
+        "limitations": [
+            "The forecast horizon is one quarter.",
+            "The model is trained on synthetic data.",
+            "The evaluation uses a chronological holdout, not external validation.",
+            "The model does not account for future policy changes, workforce shocks, new disease outbreaks or other unobserved events.",
+            "Predicted threshold crossings are model-based signals, not confirmed future operational outcomes.",
+            "The forecast threshold is the median historical post-baseline quarterly strain index and is distinct from the system archetype's recovery-strain classification threshold."
+        ]
+    }
+}

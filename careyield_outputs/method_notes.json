@@ -1,0 +1,76 @@
+{
+    "project": "CareYield AI — Healthcare Capacity and Operational Intelligence",
+    "dataset": {
+        "health_performance": "5,936 quarterly observations across 212 fictional health systems, 2018 Q1–2024 Q4.",
+        "workforce": "1,484 annual workforce observations across 212 systems, 2018–2024.",
+        "country_reference": "32 country reference records.",
+        "date_reference": "28 quarterly periods."
+    },
+    "pandemic_phases": {
+        "pre_pandemic": "2018 Q1–2020 Q1",
+        "acute_pandemic": "2020 Q2–2021 Q3",
+        "recovery": "2021 Q4–2022 Q4",
+        "post_pandemic": "2023 Q1–2024 Q4"
+    },
+    "workforce_analysis": {
+        "burnout": "Arithmetic mean across available system-year observations.",
+        "vacancy_burnout": "Pooled Pearson correlation and within-system correlation after subtracting each system's own mean.",
+        "uk_eu_comparison": "Country-level averages followed by an equal-country average for EU member countries.",
+        "burnout_periods": {
+            "pre_period": "2018–2021",
+            "post_period": "2022–2024"
+        }
+    },
+    "spending_analysis": {
+        "measure": "USD per capita.",
+        "method": "Country-year means are calculated first, followed by an equal-country EU average for each year. UK and EU comparisons use common years."
+    },
+    "disease_analysis": {
+        "cardiovascular": "Crude all-age prevalence; equal-country descriptive regional averages.",
+        "diabetes": "Age-adjusted adult prevalence for ages 20–79; equal-country descriptive regional averages.",
+        "cancer": "Crude all-age recorded incidence per 100,000. Recorded incidence is influenced by diagnosis and reporting capacity."
+    },
+    "strain_index": {
+        "definition": "Mean of standardised ICU occupancy, inversely standardised ED four-hour performance, and standardised elective waiting time.",
+        "formula": "mean(z_icu, -z_ed, z_wait)",
+        "baseline": "System-specific pre-pandemic observations."
+    },
+    "headroom_score": {
+        "formula": "100 × (0.60 × LOS opportunity percentile + 0.40 × readmission opportunity percentile)",
+        "interpretation": "Relative patient-flow improvement opportunity, not actual capacity released."
+    },
+    "peer_benchmarks": {
+        "method": "25th percentile of peer LOS and readmission values. Country-level peer comparisons are used where sufficient peers are available; otherwise a global peer fallback is used.",
+        "interpretation": "A comparative reference, not a guaranteed achievable operational target."
+    },
+    "environmental_analysis": {
+        "status": "Not measurable from supplied dataset.",
+        "missing_data": [
+            "Actual admissions volumes",
+            "Electricity consumption",
+            "Healthcare waste generation",
+            "Waste treatment and disposal",
+            "Water consumption",
+            "Procurement records",
+            "Inventory and stockout records",
+            "Emissions measurements"
+        ]
+    },
+    "predictive_analysis": {
+        "target": "Next-quarter strain index.",
+        "model": "GradientBoostingRegressor",
+        "validation": "Chronological holdout using target quarters 25–28. The model is compared with a last-observed-value baseline.",
+        "interpretation": "One-quarter-ahead demonstration forecast using synthetic historical data. It is not a validated real-world forecast."
+    },
+    "limitations": [
+        "The health-system and workforce performance data are synthetic.",
+        "Results are not evidence of real hospital performance.",
+        "No patient-level or case-mix adjustment is available.",
+        "No actual supply availability or stockout records are available.",
+        "No procurement or supplier performance records are available.",
+        "No actual healthcare waste or energy measurements are available.",
+        "Benchmark gaps do not prove that the full gap can be closed.",
+        "Correlations do not establish causation.",
+        "Predictive performance on synthetic data does not establish real-world predictive validity."
+    ]
+}

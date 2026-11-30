@@ -1,0 +1,213 @@
+country_id,system_id,country_name,date_id,strain_index,predicted_next_strain,forecast_threshold,predicted_archetype,archetype,crosses_threshold,recovers
+1,1,United Kingdom,28,4.166462984082813,3.066370243565477,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+1,2,United Kingdom,28,7.481259923549849,6.951113481677389,4.346228263327145,High Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+1,3,United Kingdom,28,6.626122702404845,6.591935685679517,4.346228263327145,High Strain (predicted),High Strain / High Flow Opportunity,False,False
+1,4,United Kingdom,28,3.391870943757151,4.293474888868554,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+1,5,United Kingdom,28,4.216379262369905,2.7207808751475624,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+1,6,United Kingdom,28,6.496570642828478,5.304313111418987,4.346228263327145,High Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+1,7,United Kingdom,28,4.887551426475027,4.616277473848724,4.346228263327145,High Strain (predicted),High Strain / High Flow Opportunity,False,False
+1,8,United Kingdom,28,4.755226132177236,3.7663035457796323,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,True
+1,9,United Kingdom,28,5.879659486183623,5.8633667864072,4.346228263327145,High Strain (predicted),High Strain / High Flow Opportunity,False,False
+1,10,United Kingdom,28,5.417207754023938,5.420601275399037,4.346228263327145,High Strain (predicted),High Strain / High Flow Opportunity,False,False
+1,11,United Kingdom,28,3.8980084922753306,4.539645576966816,4.346228263327145,High Strain (predicted),Lower Strain / Limited Flow Opportunity,True,False
+1,12,United Kingdom,28,3.003296876681064,4.855276858049442,4.346228263327145,High Strain (predicted),Lower Strain / Limited Flow Opportunity,True,False
+2,13,Ireland,28,2.328418579636719,2.4391898443885967,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+2,14,Ireland,28,3.250336894389838,2.8225768987185305,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+2,15,Ireland,28,3.292402567790179,2.5358582028674714,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+2,16,Ireland,28,3.0143501268841315,2.726489215405794,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+2,17,Ireland,28,4.023957070346636,2.676078284081467,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+2,18,Ireland,28,2.1123055580968746,3.297179150530028,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+2,19,Ireland,28,2.8344042768477906,2.609753569563491,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+2,20,Ireland,28,3.084614306341629,3.344498926821919,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+3,21,France,28,3.4363918205016346,4.025692432891677,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+3,22,France,28,5.424298041346471,3.6109122498266126,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,True
+3,23,France,28,5.606898897428728,4.12599847355776,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,True
+3,24,France,28,3.942431868991703,4.27925111795507,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+3,25,France,28,3.3281811298254866,2.7730141812172917,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+3,26,France,28,3.3970603476733268,4.216138679662325,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+3,27,France,28,3.245319689011639,3.3824910301044997,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+3,28,France,28,2.862775398794259,3.4708981109163153,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+4,29,Germany,28,2.114183781399619,2.4558598443173483,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+4,30,Germany,28,2.208936966210295,1.9913836694047975,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+4,31,Germany,28,1.6685989627381168,1.963757966946415,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+4,32,Germany,28,1.437949127618343,1.4734864571263717,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+4,33,Germany,28,1.0296552862210344,1.6957586762478472,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+4,34,Germany,28,1.6471250250976397,2.324886825639714,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+4,35,Germany,28,1.9565414350046646,1.803888927210119,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+4,36,Germany,28,2.3692552160357154,1.8512385844544834,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+5,37,Netherlands,28,2.1737706964548695,2.0676694089173004,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+5,38,Netherlands,28,2.731678873141156,3.286031638272696,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+5,39,Netherlands,28,2.291087824520138,2.5935200910296348,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+5,40,Netherlands,28,1.928157242798376,2.2441686428455956,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+5,41,Netherlands,28,3.2498955696760645,3.9183085737168333,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+5,42,Netherlands,28,3.8615113087693076,3.3578288994921883,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+5,43,Netherlands,28,3.288854998424609,3.049774204376778,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+5,44,Netherlands,28,2.075785861766597,3.954756097410227,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+6,45,Austria,28,3.9650805019794575,3.743773967387186,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+6,46,Austria,28,4.182723496536917,2.737092086829643,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+6,47,Austria,28,3.8646904539667504,2.8821902406203375,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+6,48,Austria,28,5.790141271439407,4.4538919715759375,4.346228263327145,High Strain (predicted),High Strain / High Flow Opportunity,False,False
+6,49,Austria,28,5.501617846576509,4.2374610752655215,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,True
+6,50,Austria,28,6.255285123532484,4.620291417592095,4.346228263327145,High Strain (predicted),High Strain / High Flow Opportunity,False,False
+6,51,Austria,28,5.478796805637876,5.535984222196855,4.346228263327145,High Strain (predicted),High Strain / High Flow Opportunity,False,False
+6,52,Austria,28,2.836261555280281,2.9369682455679427,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+7,53,Switzerland,28,5.92774156929319,6.130507089935078,4.346228263327145,High Strain (predicted),High Strain / High Flow Opportunity,False,False
+7,54,Switzerland,28,6.520341975255637,5.665040277969167,4.346228263327145,High Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+7,55,Switzerland,28,1.9451867131129823,2.864339622530508,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+7,56,Switzerland,28,1.998935058560079,3.557653871258133,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+7,57,Switzerland,28,4.272537437103406,2.4682261683585343,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+7,58,Switzerland,28,2.7993332453590067,2.191836092874858,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+7,59,Switzerland,28,0.5397294451419152,2.33352791522453,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+7,60,Switzerland,28,1.7725818635559458,2.9814013401622765,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+8,61,Sweden,28,2.1276318055529972,2.68569356760058,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+8,62,Sweden,28,1.6396619455059047,1.4372544323306118,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+8,63,Sweden,28,-0.5975743145114522,1.2158502602333652,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+8,64,Sweden,28,1.3250221957472057,2.2560625291101255,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+8,65,Sweden,28,1.1585184615883075,1.4648007483326637,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+8,66,Sweden,28,0.9376238079252809,1.1602212745863203,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+8,67,Sweden,28,0.2634123367310528,1.2208732938256954,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+8,68,Sweden,28,0.7092332767342429,2.3837639861093955,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+9,69,Norway,28,1.7733313517834641,2.358276652670225,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+9,70,Norway,28,1.0155861304681055,1.9295657445373577,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+9,71,Norway,28,2.171470298632988,1.9694670140713932,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+9,72,Norway,28,1.7165648444504322,1.6692631834945844,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+9,73,Norway,28,1.1230723015530442,1.807349720887961,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+9,74,Norway,28,1.6243255179399585,1.7213342469996065,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+9,75,Norway,28,2.6635888184214465,3.407583020835844,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+9,76,Norway,28,2.9270814141571964,4.447001155664651,4.346228263327145,High Strain (predicted),High Strain / Limited Flow Opportunity,True,False
+10,77,Denmark,28,1.134435246918908,3.247864208642736,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+10,78,Denmark,28,2.3267786028006747,2.816438097819528,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+10,79,Denmark,28,4.264811765103345,2.17650523779411,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+10,80,Denmark,28,2.1151125818778342,1.6292325980164901,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+10,81,Denmark,28,2.127818546123453,3.158820202657019,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+10,82,Denmark,28,1.8969457449574667,1.5674551226118394,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+10,83,Denmark,28,0.5797618295528721,1.8148155735656746,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+10,84,Denmark,28,2.915723402223044,2.206362636886368,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+11,85,Finland,28,1.2320252747430356,2.1549236492748483,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+11,86,Finland,28,0.9330560705666536,2.1768533110698485,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+11,87,Finland,28,2.63905451596797,1.9745576144825503,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+11,88,Finland,28,0.9164737761079046,2.8949676472774275,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+11,89,Finland,28,1.8856179825971724,1.5928583389343607,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+11,90,Finland,28,2.9617680389103334,5.611038117299031,4.346228263327145,High Strain (predicted),High Strain / High Flow Opportunity,True,False
+11,91,Finland,28,3.1838693157607865,1.6626246542256586,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+11,92,Finland,28,2.2294606221307567,1.7533685218040485,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+12,93,Spain,28,5.689919611173996,4.229325005499663,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,True
+12,94,Spain,28,4.9823790385194435,3.8941045694886176,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,True
+12,95,Spain,28,2.5941053131546314,2.92137226660516,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+12,96,Spain,28,2.4566515004476126,2.485915225450482,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+12,97,Spain,28,3.087985022378866,3.0303559252558414,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+12,98,Spain,28,3.8017488401875057,3.7064007228115643,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+12,99,Spain,28,3.479030671634172,3.008186642803204,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+12,100,Spain,28,2.7711094066309805,4.502378573910083,4.346228263327145,High Strain (predicted),High Strain / High Flow Opportunity,True,False
+13,101,Italy,28,2.740155348789031,2.798596822285175,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+13,102,Italy,28,5.506199363218511,4.1161697165225295,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,True
+13,103,Italy,28,3.2113765093005813,2.9705519675492766,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+13,104,Italy,28,1.6323447771712187,2.4333105100630075,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+13,105,Italy,28,3.889076097799789,3.3987072839415453,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+13,106,Italy,28,3.595363367425794,3.4426150521250083,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+13,107,Italy,28,2.565558558850082,4.821220452232505,4.346228263327145,High Strain (predicted),High Strain / High Flow Opportunity,True,False
+13,108,Italy,28,3.88207741793699,3.871128130416273,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+14,109,United States,28,2.429431120836599,2.3586343592006664,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+14,110,United States,28,2.945808345505435,2.4880841534592806,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+14,111,United States,28,2.9939930081708894,1.9975885605765709,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+14,112,United States,28,1.5699510230543305,4.134024289546694,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+14,113,United States,28,2.9963690253078696,2.2288377930374246,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+14,114,United States,28,1.8710459585181363,3.572864274905514,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+14,115,United States,28,3.5366333365824354,2.8790768594554175,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+14,116,United States,28,0.8267775428417261,1.8703550667130249,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+14,117,United States,28,4.400029391948178,5.844240011203956,4.346228263327145,High Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+14,118,United States,28,3.4163130893364477,2.6241540986109433,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+14,119,United States,28,2.1678914708361248,2.7373810061874773,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+14,120,United States,28,2.693292314983644,2.2874302593473232,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+15,121,Canada,28,5.413627597468433,4.115058137225728,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,True
+15,122,Canada,28,2.6881687782645067,1.993811998783544,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+15,123,Canada,28,2.2964506075020465,2.1511181154782686,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+15,124,Canada,28,3.391693415381655,3.785067816107108,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+15,125,Canada,28,5.265408293494775,4.078138377724698,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,True
+15,126,Canada,28,4.750154562814273,3.4579512758412427,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,True
+15,127,Canada,28,5.085207941472497,3.112380203323387,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,True
+15,128,Canada,28,2.9248003558778994,3.030869512574729,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+16,129,Australia,28,1.2103257634106834,1.803159853527056,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+16,130,Australia,28,1.790152715310559,1.740059582621826,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+16,131,Australia,28,1.748334670396167,1.5586530361364244,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+16,132,Australia,28,3.4289205256810753,3.430549289786582,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+16,133,Australia,28,1.5691699996939104,1.572111759640435,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+16,134,Australia,28,1.2379660277511353,2.0356614613817405,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+16,135,Australia,28,2.5036185963238466,2.8088056817265428,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+16,136,Australia,28,3.6054970834942206,1.6944715662522103,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+17,137,New Zealand,28,3.0350014580453553,1.903544582210311,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+17,138,New Zealand,28,0.639219103217294,1.277862251573148,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+17,139,New Zealand,28,2.2671081971073748,2.1051219204724236,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+17,140,New Zealand,28,2.028967506421284,1.8602846204723236,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+17,141,New Zealand,28,1.438042999363956,2.277759183243397,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+17,142,New Zealand,28,1.172983511790462,2.500633906196777,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+17,143,New Zealand,28,2.223794457670006,2.5468616555867345,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+17,144,New Zealand,28,1.3778248261171375,2.1192149353695493,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+18,145,Japan,28,4.042440599968283,3.215155408606445,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+18,146,Japan,28,3.4904460309373104,2.7988874014220158,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+18,147,Japan,28,2.263870054755296,3.4964908012594558,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+18,148,Japan,28,2.614554645520177,3.3566712066365296,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+18,149,Japan,28,3.7467605826993577,3.079189235943868,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+18,150,Japan,28,2.548825705328584,3.241527437243093,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+18,151,Japan,28,3.8462370548576312,4.327747209754796,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+18,152,Japan,28,2.930454487236626,3.732179978110905,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+19,153,South Korea,28,2.7163644003327327,3.2741677633048427,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+19,154,South Korea,28,1.3280132272362917,2.7550898380734643,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+19,155,South Korea,28,2.0894270854864048,2.514535860596976,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+19,156,South Korea,28,4.101002559097836,4.112839883244749,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+19,157,South Korea,28,2.301480707716772,2.9809936702713844,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+19,158,South Korea,28,3.4809169432752154,2.7576493733190035,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+19,159,South Korea,28,3.323008019140468,3.233774365833121,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+19,160,South Korea,28,2.708491563647725,3.2789929090098644,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+20,161,Brazil,28,3.055722694939694,2.598020580637928,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+20,162,Brazil,28,5.432156026321468,4.176758808485679,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,True
+20,163,Brazil,28,3.653497490463876,2.343091974282874,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+20,164,Brazil,28,0.719826995249695,3.7449352585299245,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+21,165,Mexico,28,3.242953844345282,1.9756082862363986,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+21,166,Mexico,28,1.5494680338345626,2.3120415610694747,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+21,167,Mexico,28,1.2852590707753193,2.1580218405604152,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+21,168,Mexico,28,2.9571018355321623,2.2970835546497574,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+22,169,Türkiye,28,2.681258047740242,3.5660188034521254,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+22,170,Türkiye,28,2.7973304807308375,2.0146731699519007,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+22,171,Türkiye,28,2.3026358970342464,3.1855263646933714,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+22,172,Türkiye,28,2.257244616623195,2.963187213268359,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+23,173,China,28,1.2739021684811518,2.1937948298660586,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+23,174,China,28,1.137146870912115,3.6114251840681466,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+23,175,China,28,0.9925496393727452,2.5727640602113544,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+23,176,China,28,6.558901825543355,3.710743035948621,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,True
+24,177,South Africa,28,1.9708543113119683,2.9465958298109016,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+24,178,South Africa,28,2.0583060630696886,2.7867764769969354,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+24,179,South Africa,28,2.9008135243873094,4.841450648065193,4.346228263327145,High Strain (predicted),High Strain / High Flow Opportunity,True,False
+24,180,South Africa,28,2.1971771298481237,2.216316667945247,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+25,181,India,28,3.3773026257612826,2.7133901872365,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+25,182,India,28,3.8457598412643814,2.77205235713473,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+25,183,India,28,1.7617991669639668,1.6954223930911447,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+25,184,India,28,2.4359613262698363,3.1599746348624658,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+26,185,Nigeria,28,5.056849422158171,4.124084604403865,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,True
+26,186,Nigeria,28,2.343963479473637,2.914607635162656,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+26,187,Nigeria,28,2.9392614165610254,3.0140738500062576,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+26,188,Nigeria,28,1.711552855861438,1.990141441519111,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+27,189,Kenya,28,1.8005861805927197,2.2561712277839043,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+27,190,Kenya,28,1.9915814603073236,2.205153388489928,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+27,191,Kenya,28,1.133506449423366,2.2362669195582257,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+27,192,Kenya,28,2.2369273784782813,2.3144905661170214,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+28,193,Egypt,28,3.0318062818409133,2.924139993296046,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+28,194,Egypt,28,3.0461925507504737,2.483236256975073,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+28,195,Egypt,28,1.7077185259634646,2.6455832877943894,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+28,196,Egypt,28,3.122265439772132,4.1792406945901135,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+29,197,Ethiopia,28,2.9737880090250464,2.4856545550063065,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+29,198,Ethiopia,28,1.717293065931824,2.55543121178871,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+29,199,Ethiopia,28,1.2545878582671777,2.3272948032804344,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+29,200,Ethiopia,28,2.00661294375034,3.6323355778706947,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+30,201,Uganda,28,2.5558764600678168,2.3272948032804344,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+30,202,Uganda,28,2.7300990981831674,2.3732173869349604,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+30,203,Uganda,28,2.3892995739544625,2.5287007880718777,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+30,204,Uganda,28,2.5268044972083152,2.2646189170537707,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+31,205,Malawi,28,1.436758303697636,2.1775006561296797,4.346228263327145,Lower Strain (predicted),Lower Strain / High Flow Opportunity,False,False
+31,206,Malawi,28,2.9582281574715004,2.427946685888774,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+31,207,Malawi,28,1.7234850163158093,2.35927503542655,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+31,208,Malawi,28,2.341929203854845,2.2536315999228513,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+32,209,Rwanda,28,1.3972197960208004,2.535612916042268,4.346228263327145,Lower Strain (predicted),Lower Strain / Limited Flow Opportunity,False,False
+32,210,Rwanda,28,2.9837842102997887,2.6773795628113284,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False
+32,211,Rwanda,28,1.5122894737196455,2.386161535773128,4.346228263327145,Lower Strain (predicted),High Strain / High Flow Opportunity,False,False
+32,212,Rwanda,28,3.4084473278306118,3.8241325852714945,4.346228263327145,Lower Strain (predicted),High Strain / Limited Flow Opportunity,False,False

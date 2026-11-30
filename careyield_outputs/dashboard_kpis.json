@@ -1,0 +1,16 @@
+{
+    "total_observations": 5936,
+    "total_countries": 32,
+    "total_systems": 212,
+    "total_periods": 28,
+    "mean_icu_occupancy": 75.01005727762802,
+    "mean_ed_performance": 74.35965296495958,
+    "mean_elective_wait": 12.372169811320756,
+    "mean_excess_mortality": 11.339117250673855,
+    "high_strain_systems": 106,
+    "high_flow_opportunity_systems": 105,
+    "classification_thresholds": {
+        "recovery_strain_median": 6.084525549957153,
+        "headroom_score_median": 48.584905660377366
+    }
+}

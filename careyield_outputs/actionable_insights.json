@@ -1,0 +1,34 @@
+{
+    "insights": [
+        {
+            "insight": "Investigate patient flow in high-strain systems with substantial relative flow opportunities.",
+            "evidence": "58 of 106 high-strain systems were classified as having high flow opportunity.",
+            "recommended_action": "Conduct operational audits of discharge processes, length of stay, readmissions, bed turnover and elective pathway delays.",
+            "caveat": "Relative benchmark gaps are not measured or guaranteed bed-day savings."
+        },
+        {
+            "insight": "Investigate the relationship between workforce vacancies and burnout.",
+            "evidence": "Across 1484 region-year observations, vacancy rate and burnout showed a pooled correlation of 0.580. The within-system correlation was 0.759.",
+            "recommended_action": "Review staffing levels, workload, retention, absence, recruitment and working conditions together.",
+            "caveat": "Correlation does not establish causation or the direction of the relationship."
+        },
+        {
+            "insight": "Review UK workforce vacancy and burnout pressures.",
+            "evidence": "UK vacancy averaged 12.95% compared with 7.82% across EU member countries, a difference of +5.13 percentage points. Between 2018–2021 and 2022–2024, UK burnout increased by 7.14 points. The equal-country average change across other high-income countries was +4.45 points.",
+            "recommended_action": "Investigate recruitment, retention, staff workload and workforce planning.",
+            "caveat": "These findings are synthetic-data comparisons, not verified national workforce statistics."
+        },
+        {
+            "insight": "Assess whether differences in health spending translate into better operational outcomes.",
+            "evidence": "Across common years, UK health spending averaged $4,781 per capita compared with $5,537 across EU member countries, a difference of $-756.",
+            "recommended_action": "Compare spending with service quality, access, efficiency and patient outcomes.",
+            "caveat": "Spending differences alone do not establish efficiency or effectiveness."
+        },
+        {
+            "insight": "Integrate supply-chain and environmental data.",
+            "evidence": "The current dataset contains no measured stockouts, procurement, healthcare waste, energy or emissions.",
+            "recommended_action": "Connect procurement, inventory, stockout, waste disposal, electricity and water records.",
+            "caveat": "Environmental savings cannot currently be quantified."
+        }
+    ]
+}

@@ -1,0 +1,37 @@
+{
+    "title": "CareYield AI — Executive Summary",
+    "findings": [
+        {
+            "number": 1,
+            "headline": "Burnout peaked in 2022",
+            "detail": "Staff burnout peaked in 2022 at 72.26, compared with 58.06 in the baseline year."
+        },
+        {
+            "number": 2,
+            "headline": "Vacancy and burnout are associated",
+            "detail": "Across 1484 region-year observations, vacancy rate and burnout showed a pooled correlation of 0.580. The within-system correlation was 0.759."
+        },
+        {
+            "number": 3,
+            "headline": "UK vacancy exceeds the EU average",
+            "detail": "UK vacancy averaged 12.95% compared with 7.82% across EU member countries, a difference of +5.13 percentage points."
+        },
+        {
+            "number": 4,
+            "headline": "Patient-flow improvement opportunities",
+            "detail": "58 of 106 high-strain systems were classified as having high relative flow opportunity."
+        },
+        {
+            "number": 5,
+            "headline": "Environmental and supply-chain evidence is incomplete",
+            "detail": "The dataset does not contain actual procurement, inventory, stockout, waste, energy or emissions records."
+        }
+    ],
+    "recommendation": "Before committing capital to additional hospital beds, the board should investigate patient-flow constraints in high-strain systems with substantial relative flow opportunities. Operational audits should determine whether benchmark gaps are realistically addressable. Investment decisions should also consider service demand, workforce availability, patient case mix, local operating conditions and actual supply-chain evidence.",
+    "system_counts": {
+        "total_systems": 212,
+        "high_strain_systems": 106,
+        "high_strain_high_flow_opportunity_systems": 58
+    },
+    "disclaimer": "All dataset-derived figures are based on synthetic data. Findings are demonstration outputs, not real-world health system evidence. Benchmark gaps are not guaranteed savings."
+}

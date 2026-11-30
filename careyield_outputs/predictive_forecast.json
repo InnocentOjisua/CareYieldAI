@@ -1,0 +1,42 @@
+{
+    "model": "GradientBoostingRegressor",
+    "forecast_target": "Next-quarter strain index",
+    "forecast_status": "Outperforms naive baseline on chronological holdout",
+    "features": [
+        "strain_lag1",
+        "strain_lag2",
+        "strain_lag3",
+        "strain_lag4",
+        "icu_lag1",
+        "ed_lag1",
+        "wait_lag1",
+        "beds_per_1000",
+        "health_spend_per_capita_usd"
+    ],
+    "training_rows": 2120,
+    "testing_rows": 848,
+    "test_target_periods": [
+        25,
+        26,
+        27,
+        28
+    ],
+    "naive_baseline_mae": 0.919,
+    "model_mae": 0.8976,
+    "naive_baseline_r2": 0.3695,
+    "model_r2": 0.4191,
+    "mae_improvement_pct": 2.33,
+    "forecast_threshold": 4.3462,
+    "systems_forecast": 212,
+    "systems_crossing_into_high_strain": 7,
+    "systems_predicted_to_recover": 14,
+    "finding": "The Gradient Boosting model achieved a test MAE of 0.898 strain-index units compared with 0.919 for the last-value baseline. It outperformed the baseline by 2.33% in MAE. 7 systems are predicted to cross into high strain and 14 are predicted to move below the forecast threshold.",
+    "limitations": [
+        "The forecast horizon is one quarter.",
+        "The model is trained on synthetic data.",
+        "The evaluation uses a chronological holdout, not external validation.",
+        "The model does not account for future policy changes, workforce shocks, new disease outbreaks or other unobserved events.",
+        "Predicted threshold crossings are model-based signals, not confirmed future operational outcomes.",
+        "The forecast threshold is the median historical post-baseline quarterly strain index and is distinct from the system archetype's recovery-strain classification threshold."
+    ]
+}
